@@ -23,7 +23,7 @@ export function HeroSection() {
     <section className="py-20 md:py-32 container">
       <div className="max-w-3xl mx-auto text-center">
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-600 dark:from-slate-100 dark:to-slate-400 leading-tight pb-1">
-          Using AI agents to unlock new forms of playable ads
+          Using AI agents to unlock new forms of advertising
         </h1>
         <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed">
           Born at Stanford, we're empowering game studios to effortlessly create, optimize, and scale interactive ads
