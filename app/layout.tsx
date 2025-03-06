@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     siteName: "Meeya",
     images: [
       {
-        url: "https://meeya.com/images/logo.png",
+        url: "/images/logo.png",
         width: 1200,
         height: 630,
       },
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Meeya | AI-Powered Playables",
     description: "Stanford-born company using AI agents to unlock new forms of advertising",
-    images: ["https://meeya.com/images/logo.png"],
+    images: ["/images/logo.png"],
   },
 }
 
