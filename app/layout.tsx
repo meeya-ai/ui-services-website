@@ -4,33 +4,23 @@ import type { Metadata } from "next"
 import { Inter } from "next/font/google"
 import { ThemeProvider } from "@/components/theme-provider"
 import Script from "next/script"
+import { settings } from "@/lib/settings"
 
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Meeya | AI-Powered Playables",
-  description: "Stanford-born company using AI agents to unlock new forms of advertising",
-  keywords: [
-    "Meeya",
-    "AI",
-    "playable ads",
-    "game studios",
-    "ad automation",
-    "AI marketing",
-    "game advertising",
-    "digital marketing",
-    "AI agents",
-    "game development",
-  ],
+  title: settings.seo.title,
+  description: settings.seo.description,
+  keywords: settings.seo.keywords,
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   openGraph: {
-    title: "Meeya | AI-Powered Playables",
-    description: "Stanford-born company using AI agents to unlock new forms of advertising",
+    title: settings.seo.title,
+    description: settings.seo.description,
     url: "https://meeya.com",
     siteName: "Meeya",
     images: [
       {
-        url: "/images/logo.png",
+        url: "https://meeya.com/images/logo.png",
         width: 1200,
         height: 630,
       },
@@ -40,9 +30,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Meeya | AI-Powered Playables",
-    description: "Stanford-born company using AI agents to unlock new forms of advertising",
-    images: ["/images/logo.png"],
+    title: settings.seo.title,
+    description: settings.seo.description,
+    images: ["https://meeya.com/images/logo.png"],
   },
 }
 

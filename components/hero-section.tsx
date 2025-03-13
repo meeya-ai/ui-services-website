@@ -5,9 +5,11 @@ import { ArrowRight } from "lucide-react"
 import { NetworkFlow } from "@/components/network-flow"
 import { CeoSection } from "@/components/ceo-section"
 import { useEffect, useRef } from "react"
+import { settings } from "@/lib/settings"
 
 export function HeroSection() {
   const networkContainerRef = useRef<HTMLDivElement>(null)
+  const { hero } = settings
 
   // Force a resize event after component mounts to ensure proper sizing
   useEffect(() => {
@@ -23,19 +25,16 @@ export function HeroSection() {
     <section className="py-20 md:py-32 container">
       <div className="max-w-3xl mx-auto text-center">
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-600 dark:from-slate-100 dark:to-slate-400 leading-tight pb-1">
-          Using AI agents to unlock new forms of advertising
+          {hero.title}
         </h1>
-        <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed">
-          Born at Stanford, we're empowering game studios to effortlessly create, optimize, and scale interactive ads
-          with AI.
-        </p>
+        <p className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 mb-10 leading-relaxed">{hero.subtitle}</p>
         <div className="flex justify-center">
           <Button
             size="lg"
             className="group bg-slate-900 text-white hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
-            onClick={() => window.open("https://tally.so/r/wQkKGp", "_blank")}
+            onClick={() => window.open(hero.ctaUrl, "_blank")}
           >
-            Join the Waitlist
+            {hero.ctaText}
             <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Button>
         </div>

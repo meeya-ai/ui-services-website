@@ -1,8 +1,11 @@
 import Image from "next/image"
 import { Heart } from "lucide-react"
 import { PrivacyPolicy } from "@/components/privacy-policy"
+import { settings } from "@/lib/settings"
 
 export function Footer() {
+  const { company } = settings
+
   return (
     <footer className="border-t border-zinc-200 py-8 dark:border-zinc-800">
       <div className="container">
@@ -22,11 +25,13 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500 dark:text-slate-500">
-          <p>© 2025, Meeya Inc. All Rights Reserved.</p>
+          <p>
+            © {company.foundedYear}, {company.name} All Rights Reserved.
+          </p>
           <div className="flex items-center gap-1 mt-2 md:mt-0">
             <span>Built with</span>
             <Heart className="h-3 w-3 text-red-500 fill-red-500" />
-            <span>in Stanford, CA</span>
+            <span>in {company.location}</span>
           </div>
         </div>
       </div>
