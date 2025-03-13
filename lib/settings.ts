@@ -16,7 +16,7 @@ export const settings = {
 
     // Hero section content
     hero: {
-        title: "Using AI agents to democratize playable ads",
+        title: "Using AI to democratize playable ads",
         subtitle:
             "Born at Stanford, we're empowering game studios to effortlessly create, optimize, and scale interactive ads with AI.",
         ctaText: "Get in Touch",
